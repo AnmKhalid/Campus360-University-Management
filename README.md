@@ -44,6 +44,17 @@ Campus360 helps manage student records, course information, enrollments, and exa
 - Pointers and pointer member access
 - File handling with `ifstream` and `ofstream`
 
+> Note: The original course outline supplied for this project lists C topics, while the student confirmed that the language used was C++. This repository is implemented in C++ as requested. It uses structures and fixed-size arrays to keep the design close to introductory procedural programming.
+
+## Download the project
+
+You can either browse the source files directly on GitHub or download the complete project as a ZIP archive.
+
+1. Download [`Campus360-University-Management.zip`](./Campus360-University-Management.zip) from this repository.
+2. Extract the ZIP file on your computer.
+3. Open the extracted `Campus360-University-Management` folder in Visual Studio Code or a terminal.
+4. Open the terminal in the project root (the folder containing `src` and `data`).
+5. Follow the compile and run instructions below for your operating system.
 
 ## Requirements
 
