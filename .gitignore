@@ -1,0 +1,16 @@
+# Compiled executables
+*.exe
+Campus360
+Campus360.exe
+*.o
+*.out
+
+# IDE folders
+.vscode/
+.idea/
+*.cbp
+*.depend
+*.layout
+
+# Keep data files tracked if you intentionally want sample data.
+# Add private/local data files here if they contain real personal information.
