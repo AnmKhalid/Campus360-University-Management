@@ -44,7 +44,6 @@ Campus360 helps manage student records, course information, enrollments, and exa
 - Pointers and pointer member access
 - File handling with `ifstream` and `ofstream`
 
-> Note: The original course outline supplied for this project lists C topics, while the student confirmed that the language used was C++. This repository is implemented in C++ as requested. It uses structures and fixed-size arrays to keep the design close to introductory procedural programming.
 
 ## Download the project
 
